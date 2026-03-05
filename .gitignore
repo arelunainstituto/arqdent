@@ -1,0 +1,11 @@
+# Ignorar ficheiros sensíveis e temporários
+.env
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.egg-info/
+.venv/
+venv/
+dist/
+.streamlit/secrets.toml
